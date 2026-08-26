@@ -1,0 +1,6 @@
+{
+  "name": "جدواك - Jadwak",
+  "description": "منصة دراسات الجدوى السريعة والحاسبة المالية للمشاريع، مع تحليل نقطة التعادل، محاكاة السيناريوهات، التوقعات الشهرية، وتصدير واستيراد البيانات بصيغ JSON و CSV و PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
